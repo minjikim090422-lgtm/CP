@@ -272,10 +272,10 @@ A spreadsheet will be prepared to organize responses and calculate errors.
 
 Assuming the columns are arranged as above and the first participant is in row 2:
 
-- Easy Absolute Error: `=ABS(C2-B2)`
-- Easy Prediction Error: `=C2-B2`
-- Difficult Absolute Error: `=ABS(G2-F2)`
-- Difficult Prediction Error: `=G2-F2`
+- Easy Absolute Error: `=ABS(E2-D2)`
+- Easy Prediction Error: `=E2-D2`
+- Difficult Absolute Error: `=ABS(I2-H2)`
+- Difficult Prediction Error: `=I2-H2`
 
 The formulas can be filled down for all participants.
 
@@ -326,6 +326,13 @@ These limitations should be revisited after data collection, when the actual pat
 - [ ] Calculate condition-level averages
 - [ ] Create graphs
 - [ ] Compare the Easy and Difficult conditions
+- [ ] Group participants by gender
+- [ ] Group participants by age
+- [ ] Calculate average MAE for each gender group
+- [ ] Calculate average MAE for each age group
+- [ ] Compare Easy and Difficult MAE within each group
+- [ ] Create additional graphs for gender and age group comparisons
+
 
 ### Final Project
 
@@ -356,6 +363,9 @@ These limitations should be revisited after data collection, when the actual pat
 | Data collection | Not yet started |
 | Data analysis | Pending |
 | Results and discussion | Pending |
+| Gender and age group analysis plan | Proposed |
+| Demographic data collection | In progress / To be confirmed |
+| Additional subgroup analysis | Pending |
 
 ---
 
@@ -458,17 +468,17 @@ The following graphs may be included in the supplementary analysis:
 
 These graphs will help visualize possible differences in self-evaluation accuracy among participant groups.
 
+
 ## 14.6 Important Considerations
 
-Several limitations should be considered when interpreting these additional results.
+Several additional considerations apply to the gender and age group analyses.
 
-1. **Sample Size:** Groups with very few participants may produce unreliable averages.
-2. **Unequal Group Distribution:** Differences in the number of participants across groups may affect comparisons.
-3. **Interpretation:** Observed differences do not necessarily mean that gender or age directly causes differences in self-evaluation accuracy.
+1. **Sample Size:** Groups with very few participants may produce unreliable averages. Statistical comparisons should only be conducted when there are sufficient participants.
+2. **Unequal Group Distribution:** Differences in the number of participants across groups should be considered when interpreting results.
+3. **Privacy:** Demographic information should be collected only when necessary and analyzed without identifying individual participants.
 4. **Exploratory Analysis:** These comparisons are supplementary and should not replace the main investigation of task difficulty.
-5. **Privacy:** Demographic information should be collected only when necessary and analyzed without identifying individual participants.
 
-If the number of participants is insufficient for meaningful statistical comparisons, the results will be presented descriptively using averages and graphs.
+If the number of participants is insufficient for meaningful comparisons, the results will be presented descriptively using averages and graphs.
 
 ## 14.7 Final Analysis Structure
 
