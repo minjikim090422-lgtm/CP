@@ -165,6 +165,15 @@ For each participant:
 - Difficult actual score
 - Difficult predicted score
 
+
+Additionally, the following demographic information may be collected for supplementary analysis:
+
+- Gender (optional)
+- Age or age group (optional)
+
+This information will be used to explore possible differences in self-evaluation accuracy across participant groups. Participants should be allowed to leave these questions unanswered.
+
+
 The survey should record each participant's predicted score separately after each condition.
 
 ---
@@ -251,11 +260,13 @@ Graph 3 is the main graph for evaluating the primary hypothesis.
 
 A spreadsheet will be prepared to organize responses and calculate errors.
 
-| ID | Easy Actual | Easy Predicted | Easy Abs. Error | Easy Error | Difficult Actual | Difficult Predicted | Difficult Abs. Error | Difficult Error |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | | | | | | | | |
-| 2 | | | | | | | | |
-| 3 | | | | | | | | |
+
+| ID | Gender | Age | Easy Actual | Easy Predicted | Easy Abs. Error | Easy Error | Difficult Actual | Difficult Predicted | Difficult Abs. Error | Difficult Error |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | | | | | | | | | | |
+| 2 | | | | | | | | | | |
+| 3 | | | | | | | | | | |
+
 
 ### Spreadsheet Formulas
 
@@ -361,6 +372,120 @@ The immediate priority is to complete the research design before distributing th
 The project will then use the collected data to evaluate whether self-evaluation accuracy differs between Easy and Difficult tasks.
 
 ---
+
+
+---
+
+# 14. Additional Analysis: Gender and Age Group Differences
+
+## 14.1 Purpose
+
+In addition to comparing self-evaluation accuracy between Easy and Difficult tasks, this study will explore whether self-evaluation accuracy differs across gender and age groups.
+
+These analyses will provide additional insights into possible differences in self-evaluation patterns among participants.
+
+However, the primary focus of this research will remain the relationship between task difficulty and self-evaluation accuracy.
+
+## 14.2 Gender-Based Analysis
+
+Participants will be grouped according to their reported gender.
+
+The following measurements will be compared:
+
+| Measurement | Description |
+|---|---|
+| Easy MAE | Average absolute error on easy questions |
+| Difficult MAE | Average absolute error on difficult questions |
+| Easy Actual Score | Average actual score on easy questions |
+| Difficult Actual Score | Average actual score on difficult questions |
+| Easy Predicted Score | Average predicted score on easy questions |
+| Difficult Predicted Score | Average predicted score on difficult questions |
+
+### Research Questions
+
+- Does self-evaluation accuracy differ across gender groups?
+- Does task difficulty affect self-evaluation accuracy differently across gender groups?
+
+The results will be used to identify possible patterns rather than assume that one gender is more accurate at self-evaluation.
+
+## 14.3 Age-Based Analysis
+
+Participants will also be grouped by age to examine whether self-evaluation accuracy varies across different age groups.
+
+A possible grouping method is:
+
+| Age Group | Age Range |
+|---|---|
+| Group 1 | 13–14 |
+| Group 2 | 15–16 |
+| Group 3 | 17–18 |
+
+The final grouping may be adjusted depending on the number of participants in each group.
+
+The same measurements used in the gender-based analysis will be calculated for each age group.
+
+### Research Questions
+
+- Does self-evaluation accuracy differ across age groups?
+- Do participants in different age groups show different patterns of self-evaluation when completing difficult tasks?
+
+## 14.4 Comparison of MAE Differences
+
+An additional measurement will be used to examine how much self-evaluation error changes between Easy and Difficult tasks.
+
+**Formula:**
+
+`MAE Difference = Difficult Absolute Error - Easy Absolute Error`
+
+Interpretation:
+
+- Positive value: The participant has a higher self-evaluation error on difficult tasks.
+- Negative value: The participant has a higher self-evaluation error on easy tasks.
+- Zero: The participant has the same self-evaluation error in both conditions.
+
+The average MAE difference can also be compared across gender and age groups.
+
+## 14.5 Planned Graphs
+
+The following graphs may be included in the supplementary analysis:
+
+| Graph | Comparison | Purpose |
+|---|---|---|
+| Graph 5 | Average MAE by Gender | Compare self-evaluation accuracy across gender groups |
+| Graph 6 | Average MAE by Age Group | Compare self-evaluation accuracy across age groups |
+| Graph 7 | Easy vs. Difficult MAE by Gender | Examine whether task difficulty affects gender groups differently |
+| Graph 8 | Easy vs. Difficult MAE by Age Group | Examine whether task difficulty affects age groups differently |
+
+These graphs will help visualize possible differences in self-evaluation accuracy among participant groups.
+
+## 14.6 Important Considerations
+
+Several limitations should be considered when interpreting these additional results.
+
+1. **Sample Size:** Groups with very few participants may produce unreliable averages.
+2. **Unequal Group Distribution:** Differences in the number of participants across groups may affect comparisons.
+3. **Interpretation:** Observed differences do not necessarily mean that gender or age directly causes differences in self-evaluation accuracy.
+4. **Exploratory Analysis:** These comparisons are supplementary and should not replace the main investigation of task difficulty.
+5. **Privacy:** Demographic information should be collected only when necessary and analyzed without identifying individual participants.
+
+If the number of participants is insufficient for meaningful statistical comparisons, the results will be presented descriptively using averages and graphs.
+
+## 14.7 Final Analysis Structure
+
+The complete statistical analysis will be organized into three main parts.
+
+| Stage | Analysis | Priority |
+|---|---|---|
+| 1 | Overall comparison of Easy and Difficult tasks | Primary |
+| 2 | Comparison by Gender | Additional |
+| 3 | Comparison by Age Group | Additional |
+
+The main research question remains:
+
+**Does task difficulty affect the accuracy of students' self-evaluations?**
+
+The additional analyses will explore whether the relationship between task difficulty and self-evaluation accuracy shows different patterns across gender and age groups.
+
 
 ## Project Note
 
